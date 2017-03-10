@@ -1,1 +1,1 @@
-Welcome to the Registro-e-Compensa-o-de-Boletos wiki!
+Projeto destinado à disciplina de Análise e Projeto de Sistemas I.
