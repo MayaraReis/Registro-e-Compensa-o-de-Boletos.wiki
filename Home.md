@@ -1,1 +1,1 @@
-Projeto destinado à disciplina de Análise e Projeto de Sistemas I.
+Projeto destinado à disciplina de Análise e Projeto de Sistemas I e Projeto Integrador de Sistemas I.
