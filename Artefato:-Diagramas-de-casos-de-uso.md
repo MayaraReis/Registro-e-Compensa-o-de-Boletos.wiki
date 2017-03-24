@@ -4,5 +4,5 @@
 
 ![](https://github.com/walison25/Casos-de-Uso/blob/master/UC01-Consulta.JPG)
 
-https://github.com/walison25/Casos-de-Uso/blob/master/UC02-Cancelamento.JPG
+![](https://github.com/walison25/Casos-de-Uso/blob/master/UC02-Cancelamento.JPG)
 
